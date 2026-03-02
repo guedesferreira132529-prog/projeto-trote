@@ -1,0 +1,40 @@
+body {
+    /*cor de fundo */
+    background-color: blue;
+    /*flexbox*/
+    display: flex;
+    /*alinhamento no horizontal */
+    justify-content: center;
+    /* alinhamento na vertical */
+    align-items: center;
+    /*altura da pagina ocupar a tela inteira verticalmente*/
+    height: 100vh; /*100 significa 100% */
+
+}
+.Cartão {
+    /*para referenciar um class da div usa um .*/
+    /*usamos class para reutilizar estilos */
+    background-color: #fff;
+    /*cantos arredondados*/
+    border-radius: 10px;
+    padding: 20px;/*top-cima botton-baixo rigth e left-direita e esquerda(adicioanr na frente do paddding exemplo padding-left 20px */
+    text-align: center;/*alinhamento do texto na div*/
+}
+
+button {
+    border: none;/*tirar borda*/
+    background-color :red ;
+    color : black ;
+    border-radius: 10px;
+    padding: 10px 20px; /* se colocar dessa maneira ele vai colocar o primeiro numero no top/botton e o segundo valor no rigth e left */
+    cursor: pointer; /* Cria cursor do mouse quando passa por cima do botão */
+}
+.imagem{
+    width: 120px; /*largura*/
+    height: 120px;/*altura*/
+    border-radius: 50%; /* bordas arredondadas - foto circular */
+    border: 3px solid #3714d1;
+
+    
+}
+
